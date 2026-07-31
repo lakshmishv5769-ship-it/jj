@@ -1,0 +1,365 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    height:100vh;
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(-45deg,#ff4d6d,#ff758f,#ff8fab,#ffc2d1);
+    background-size:400% 400%;
+    animation:bgMove 10s ease infinite;
+}
+
+@keyframes bgMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+section{
+    position:absolute;
+    width:100%;
+    height:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+    color:white;
+}
+
+.hidden{
+    display:none;
+}
+
+h1{
+    font-size:70px;
+    font-family:'Dancing Script',cursive;
+}
+
+h2{
+    margin-top:15px;
+    font-size:35px;
+}
+
+p{
+    margin-top:20px;
+    font-size:22px;
+    line-height:1.8;
+}
+
+.card{
+    width:90%;
+    max-width:700px;
+    background:rgba(255,255,255,.18);
+    backdrop-filter:blur(15px);
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+
+button{
+    margin-top:30px;
+    padding:15px 35px;
+    border:none;
+    border-radius:50px;
+    cursor:pointer;
+    font-size:18px;
+    background:white;
+    color:#ff2f75;
+    font-weight:bold;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.08);
+}
+
+#musicButton{
+    position:absolute;
+    top:20px;
+    right:20px;
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    font-size:24px;
+}
+
+#typing{
+    white-space:pre-line;
+    min-height:260px;
+}
+
+#hearts{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+}
+
+.heart{
+    position:absolute;
+    bottom:-40px;
+    font-size:24px;
+    animation:float 7s linear forwards;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(0);
+        opacity:1;
+    }
+    to{
+        transform:translateY(-120vh);
+        opacity:0;
+    }
+}
+/* ==============================
+   Progress Bar
+============================== */
+
+#progressBar{
+
+width:90%;
+
+height:16px;
+
+background:#ffd6e7;
+
+border-radius:20px;
+
+margin:20px auto;
+
+overflow:hidden;
+
+}
+
+#progress{
+
+width:0%;
+
+height:100%;
+
+background:#ff2f75;
+
+transition:1s;
+
+}
+
+#levelTitle{
+
+margin-bottom:15px;
+
+}
+#reward h1{
+
+font-size:55px;
+
+color:white;
+
+}
+
+#reward p{
+
+font-size:22px;
+
+line-height:2;
+
+}
+#giftBox{
+
+font-size:120px;
+
+cursor:pointer;
+
+margin:30px;
+
+transition:.4s;
+
+user-select:none;
+
+}
+
+#giftBox:hover{
+
+transform:scale(1.15) rotate(10deg);
+
+}
+
+#giftMessage{
+
+margin-top:25px;
+
+font-size:28px;
+
+font-weight:bold;
+
+color:white;
+
+min-height:70px;
+
+}
+
+#giftNext{
+
+display:none;
+
+}
+/* ===========================
+   Reasons Page
+=========================== */
+
+#reasonText{
+
+font-size:30px;
+
+font-weight:bold;
+
+margin-top:40px;
+
+min-height:140px;
+
+animation:fadeReason .6s;
+
+}
+
+#reasonCount{
+
+margin-top:20px;
+
+color:white;
+
+}
+
+@keyframes fadeReason{
+
+from{
+
+opacity:0;
+
+transform:translateY(25px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+/* =======================
+   Love Wheel
+======================= */
+
+#wheel{
+
+font-size:140px;
+
+margin:30px;
+
+transition:3s;
+
+}
+
+.spin{
+
+transform:rotate(1440deg);
+
+}
+
+#wheelResult{
+
+margin-top:30px;
+
+min-height:80px;
+
+color:white;
+
+font-size:30px;
+
+font-weight:bold;
+
+}
+
+#wheelNext{
+
+display:inline-block;
+
+margin-top:30px;
+
+}
+/* ================= Promise Wall ================= */
+
+#promiseText{
+
+font-size:28px;
+
+line-height:1.8;
+
+min-height:140px;
+
+animation:fadeReason .6s;
+
+}
+
+#promiseCount{
+
+margin-top:20px;
+
+font-size:30px;
+
+}
+/* ================= Grand Finale ================= */
+
+#finalMessage{
+
+font-size:24px;
+
+line-height:2;
+
+margin-top:30px;
+
+animation:fadeReason 1s;
+
+}
+
+.firework{
+
+position:fixed;
+
+font-size:35px;
+
+animation:explode 2s linear forwards;
+
+pointer-events:none;
+
+}
+
+@keyframes explode{
+
+0%{
+
+transform:scale(.2);
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-300px) scale(2);
+
+opacity:0;
+
+}
+
+}

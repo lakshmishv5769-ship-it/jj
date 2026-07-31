@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Quest ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div id="hearts"></div>
+
+<button id="musicButton">🎵</button>
+
+<section id="welcome">
+
+    <h1>Happy Girlfriend's Day</h1>
+
+    <h2>My Muddu ❤️</h2>
+
+    <p>
+        Welcome to Love Quest...
+        <br><br>
+        A journey made with love,
+        only for you.
+    </p>
+
+    <button onclick="showLetter()">
+        Begin Adventure ❤️
+    </button>
+
+</section>
+
+<section id="letter" class="hidden">
+
+    <div class="card">
+
+        <h2>💌 A Letter For My Muddu</h2>
+
+        <p id="typing"></p>
+
+        <button onclick="startQuiz()">
+            Continue ❤️
+        </button>
+
+    </div>
+
+</section>
+
+<section id="quiz" class="hidden">
+
+    <div class="card">
+
+       <h2 id="levelTitle">
+🎮 Love Quiz - Level 1
+</h2>
+
+<div id="progressBar">
+
+<div id="progress"></div>
+
+</div>
+
+        <h3 id="question"></h3>
+
+        <div id="answers"></div>
+
+        <p id="score">Score : 0</p>
+
+    </div>
+
+</section>
+<!-- Reward Page -->
+<!-- ================= Gift Box ================= -->
+
+<section id="giftPage" class="hidden">
+
+<div class="card">
+
+<h1>🎁 Mystery Gift Box 🎁</h1>
+
+<p>
+
+Tap the gift box to reveal your surprise ❤️
+
+</p>
+
+<div id="giftBox" onclick="openGift()">
+
+🎁
+
+</div>
+
+<p id="giftMessage"></p>
+
+<button id="giftNext"
+
+onclick="nextLoveGame()"
+
+style="display:none;">
+
+Continue ❤️
+
+</button>
+
+</div>
+
+</section>
+
+
+<section id="reward" class="hidden">
+
+<div class="card">
+
+<h1>🎉 Congratulations Muddu! 🎉</h1>
+
+<h2>You completed Love Quiz ❤️</h2>
+
+<p>
+
+You unlocked...
+
+💖 Unlimited Hugs
+
+🌹 Endless Love
+
+🤗 One Long Drive
+
+🍫 Chocolate Date
+
+🎬 Movie Night
+
+💝 Forever Care
+
+</p>
+
+<button onclick="nextChapter()">
+
+Open Next Surprise ❤️
+
+</button>
+
+</div>
+
+</section>
+<!-- ================= Reasons Page ================= -->
+
+<section id="reasonsPage" class="hidden">
+
+<div class="card">
+
+<h1>🌹 50 Reasons Why You're Special 🌹</h1>
+
+<h2 id="reasonCount">
+
+Reason 1 / 50
+
+</h2>
+
+<p id="reasonText">
+
+Click below ❤️
+
+</p>
+
+<button onclick="nextReason()">
+
+Next Reason ❤️
+
+</button>
+
+</div>
+
+</section>
+<!-- ================= Spin Wheel ================= -->
+
+<section id="wheelPage" class="hidden">
+
+<div class="card">
+
+<h1>🎡 Spin the Love Wheel 🎡</h1>
+
+<p>
+Spin once and unlock your surprise ❤️
+</p>
+
+<div id="wheel">
+
+🎡
+
+</div>
+
+<button onclick="spinWheel()">
+
+SPIN ❤️
+
+</button>
+
+<h2 id="wheelResult"></h2>
+
+<button id="wheelNext"
+
+onclick="nextPromise()">
+
+Continue ❤️
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ================= Promise Wall ================= -->
+
+<section id="promisePage" class="hidden">
+
+<div class="card">
+
+<h1>💍 My Promises To You 💍</h1>
+
+<h2 id="promiseCount">
+Promise 1 / 15
+</h2>
+
+<p id="promiseText">
+Click below ❤️
+</p>
+
+<button onclick="nextPromiseItem()">
+Next Promise ❤️
+</button>
+
+</div>
+
+</section>
+<!-- ================= Grand Finale ================= -->
+
+<section id="finalPage" class="hidden">
+
+<div class="card">
+
+<h1>💖 Happy Girlfriend's Day 💖</h1>
+
+<h2>My Dearest Muddu ❤️</h2>
+
+<p id="finalMessage">
+
+Thank you for completing this little journey.
+
+Every page, every game,
+every surprise...
+
+was made with love.
+
+No matter where life takes us,
+
+I hope you always smile,
+stay strong,
+and keep believing in yourself.
+
+You are special.
+
+You are appreciated.
+
+You are loved more than words can say.
+
+Forever and Always,
+
+❤️ Your Forever Person ❤️
+
+</p>
+
+<button onclick="celebrate()">
+
+🎆 One Last Surprise 🎆
+
+</button>
+
+</div>
+
+</section>
+<script src="script.js"></script>
+
+</body>
+</html>
